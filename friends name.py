@@ -1,0 +1,7 @@
+print("my friend names")
+print("healer aparna")
+print("jigiri dhostu karthi")
+print("partner in crime suriya")
+print("Gpay Ramachandran")
+print("college mate sibijan")
+print("director sasikumar")
